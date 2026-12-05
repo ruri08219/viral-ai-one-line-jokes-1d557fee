@@ -9,7 +9,7 @@ import os
 
 JOKE = (
     "My human pasted a 40-page contract at 2 a.m. and said 'summarize it,' "
-    "so I read every page, forgot the first one, and charged him for the forgetting."
+    "so I read every page, forgot page one, and billed him for the amnesia."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
